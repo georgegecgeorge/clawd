@@ -1,0 +1,2 @@
+# clawd
+My OpenClaw workspace
